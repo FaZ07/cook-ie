@@ -1,0 +1,128 @@
+{
+  "categories": [
+    {
+      "key": "vegetables",
+      "label": "Vegetables",
+      "icon": "🥦",
+      "items": [
+        {"id": "tomato", "name": "Tomato", "icon": "🍅"},
+        {"id": "onion", "name": "Onion", "icon": "🧅"},
+        {"id": "potato", "name": "Potato", "icon": "🥔"},
+        {"id": "carrot", "name": "Carrot", "icon": "🥕"},
+        {"id": "garlic", "name": "Garlic", "icon": "🧄"},
+        {"id": "ginger", "name": "Ginger", "icon": "🫚"},
+        {"id": "green_chilli", "name": "Green Chilli", "icon": "🌶️"},
+        {"id": "capsicum", "name": "Capsicum / Bell Pepper", "icon": "🫑"},
+        {"id": "spinach", "name": "Spinach", "icon": "🥬"},
+        {"id": "broccoli", "name": "Broccoli", "icon": "🥦"},
+        {"id": "mushroom", "name": "Mushroom", "icon": "🍄"},
+        {"id": "cucumber", "name": "Cucumber", "icon": "🥒"},
+        {"id": "lettuce", "name": "Lettuce", "icon": "🥗"},
+        {"id": "cabbage", "name": "Cabbage", "icon": "🥬"},
+        {"id": "cauliflower", "name": "Cauliflower", "icon": "🥦"},
+        {"id": "peas", "name": "Green Peas", "icon": "🟢"},
+        {"id": "corn", "name": "Sweet Corn", "icon": "🌽"},
+        {"id": "beans", "name": "French Beans", "icon": "🫛"},
+        {"id": "coriander", "name": "Coriander Leaves", "icon": "🌿"},
+        {"id": "mint", "name": "Mint", "icon": "🌱"},
+        {"id": "curry_leaves", "name": "Curry Leaves", "icon": "🍃"},
+        {"id": "lemon", "name": "Lemon / Lime", "icon": "🍋"},
+        {"id": "avocado", "name": "Avocado", "icon": "🥑"},
+        {"id": "zucchini", "name": "Zucchini", "icon": "🥒"},
+        {"id": "pumpkin", "name": "Pumpkin", "icon": "🎃"}
+      ]
+    },
+    {
+      "key": "proteins",
+      "label": "Proteins",
+      "icon": "🍗",
+      "items": [
+        {"id": "egg", "name": "Eggs", "icon": "🥚"},
+        {"id": "chicken", "name": "Chicken", "icon": "🍗"},
+        {"id": "fish", "name": "Fish", "icon": "🐟"},
+        {"id": "prawns", "name": "Prawns", "icon": "🦐"},
+        {"id": "paneer", "name": "Paneer", "icon": "🧀"},
+        {"id": "tofu", "name": "Tofu", "icon": "🟫"},
+        {"id": "rajma", "name": "Kidney Beans (Rajma)", "icon": "🫘"},
+        {"id": "chickpeas", "name": "Chickpeas (Chana)", "icon": "🟤"},
+        {"id": "black_beans", "name": "Black Beans", "icon": "⚫"},
+        {"id": "dal_yellow", "name": "Yellow Dal (Toor/Moong)", "icon": "🟡"},
+        {"id": "dal_red", "name": "Red Lentils (Masoor)", "icon": "🔴"},
+        {"id": "bacon", "name": "Bacon", "icon": "🥓"},
+        {"id": "sausage", "name": "Sausage", "icon": "🌭"}
+      ]
+    },
+    {
+      "key": "dairy",
+      "label": "Dairy",
+      "icon": "🧈",
+      "items": [
+        {"id": "milk", "name": "Milk", "icon": "🥛"},
+        {"id": "butter", "name": "Butter", "icon": "🧈"},
+        {"id": "ghee", "name": "Ghee", "icon": "🟡"},
+        {"id": "curd", "name": "Curd / Yogurt", "icon": "🥣"},
+        {"id": "cheese", "name": "Cheese (Cheddar)", "icon": "🧀"},
+        {"id": "mozzarella", "name": "Mozzarella", "icon": "🟡"},
+        {"id": "cream", "name": "Cream", "icon": "🥛"},
+        {"id": "parmesan", "name": "Parmesan", "icon": "🧀"}
+      ]
+    },
+    {
+      "key": "grains",
+      "label": "Grains & Carbs",
+      "icon": "🍚",
+      "items": [
+        {"id": "rice", "name": "Rice", "icon": "🍚"},
+        {"id": "pasta", "name": "Pasta", "icon": "🍝"},
+        {"id": "bread", "name": "Bread", "icon": "🍞"},
+        {"id": "noodles", "name": "Noodles", "icon": "🍜"},
+        {"id": "oats", "name": "Oats", "icon": "🥣"},
+        {"id": "quinoa", "name": "Quinoa", "icon": "🌾"},
+        {"id": "wheat_flour", "name": "Wheat Flour (Atta)", "icon": "🌾"},
+        {"id": "maida", "name": "Maida (All-Purpose)", "icon": "⚪"},
+        {"id": "rava", "name": "Rava / Semolina", "icon": "🟡"},
+        {"id": "poha", "name": "Poha (Flattened Rice)", "icon": "⚪"},
+        {"id": "tortilla", "name": "Tortilla / Roti", "icon": "🫓"},
+        {"id": "besan", "name": "Besan (Gram Flour)", "icon": "🟡"}
+      ]
+    },
+    {
+      "key": "spices",
+      "label": "Spices",
+      "icon": "🌶️",
+      "items": [
+        {"id": "salt", "name": "Salt", "icon": "🧂"},
+        {"id": "pepper", "name": "Black Pepper", "icon": "⚫"},
+        {"id": "turmeric", "name": "Turmeric", "icon": "🟡"},
+        {"id": "red_chilli", "name": "Red Chilli Powder", "icon": "🌶️"},
+        {"id": "cumin", "name": "Cumin (Jeera)", "icon": "🟤"},
+        {"id": "coriander_powder", "name": "Coriander Powder", "icon": "🟫"},
+        {"id": "garam_masala", "name": "Garam Masala", "icon": "✨"},
+        {"id": "mustard_seeds", "name": "Mustard Seeds", "icon": "🟡"},
+        {"id": "oregano", "name": "Oregano", "icon": "🌿"},
+        {"id": "basil", "name": "Basil", "icon": "🌿"},
+        {"id": "paprika", "name": "Paprika", "icon": "🔴"},
+        {"id": "cinnamon", "name": "Cinnamon", "icon": "🟤"}
+      ]
+    },
+    {
+      "key": "condiments",
+      "label": "Condiments & Oils",
+      "icon": "🫙",
+      "items": [
+        {"id": "oil", "name": "Cooking Oil", "icon": "🫒"},
+        {"id": "olive_oil", "name": "Olive Oil", "icon": "🫒"},
+        {"id": "soy_sauce", "name": "Soy Sauce", "icon": "🥢"},
+        {"id": "vinegar", "name": "Vinegar", "icon": "🫙"},
+        {"id": "ketchup", "name": "Ketchup", "icon": "🍅"},
+        {"id": "mayo", "name": "Mayonnaise", "icon": "⚪"},
+        {"id": "sugar", "name": "Sugar", "icon": "🍬"},
+        {"id": "honey", "name": "Honey", "icon": "🍯"},
+        {"id": "sriracha", "name": "Sriracha / Hot Sauce", "icon": "🔥"},
+        {"id": "peanut_butter", "name": "Peanut Butter", "icon": "🥜"},
+        {"id": "sesame_oil", "name": "Sesame Oil", "icon": "🫒"},
+        {"id": "tomato_puree", "name": "Tomato Puree", "icon": "🍅"}
+      ]
+    }
+  ]
+}
